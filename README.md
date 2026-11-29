@@ -16,6 +16,7 @@ This project is relatedto a company that why customer leave company.
 
 
 # Project Outcome
+If you continouselly do your work then you improve your sklls day by day.
 
 
 # 🔑Key Insights:
