@@ -16,7 +16,11 @@ This project is relatedto a company that why customer leave company.
 
 
 # Project Outcome
-If you continouselly do your work then you improve your sklls day by day.
+If you continouselly do your work then you improve your skills day by day.
+
+
+# Project Explanation:
+I recently learn this project on Churn Analysis DAta so that we find that how perform our business day by day.
 
 
 # 🔑Key Insights:
