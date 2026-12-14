@@ -18,6 +18,8 @@ This project is relatedto a company that why customer leave company.
 # Project Outcome
 Why customers leave our company, what is the main reason that they are leaved our company. 
 
+# DASHBOARD
+
 
 # 🔑Key Insights:
 • The analysis revealed top-performing vendors, sales trends, and areas for improvement.
