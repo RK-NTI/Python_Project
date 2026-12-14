@@ -11,10 +11,6 @@
 • The project helped me analyze vendor performance, identify top-performing vendors, and understand areas for improvement.
 
 
-# Project Outcome
-Why customers leave our company, what is the main reason that they are leaved our company. 
-
-# DASHBOARD
 
 
 # 🔑Key Insights:
