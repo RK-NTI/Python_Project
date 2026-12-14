@@ -7,10 +7,6 @@
 • The main purpose of this project is that analyze vender performance and find meaningful insights.
 
 
-# About Project
-This project is relatedto a company that why customer leave company.
-
-
 # 🚀 Project Outcome:
 • The project helped me analyze vendor performance, identify top-performing vendors, and understand areas for improvement.
 
