@@ -11,7 +11,6 @@
 • The project helped me analyze vendor performance, identify top-performing vendors, and understand areas for improvement.
 
 
-# github.com
 
 
 # 🔑Key Insights:
